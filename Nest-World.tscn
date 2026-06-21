@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bw4ffkja4kwf8"]
+
+[ext_resource type="Texture2D" uid="uid://mhpyd62684n4" path="res://spidey-boy.png" id="1_xj2se"]
+
+[node name="Nest" type="Node2D" unique_id=1542104825]
+
+[node name="SpideyBoy" type="Sprite2D" parent="." unique_id=1680911043]
+position = Vector2(-11, 127)
+texture = ExtResource("1_xj2se")
