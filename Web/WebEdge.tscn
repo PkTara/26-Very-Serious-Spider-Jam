@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://0w5tkkdccyb8"]
+
+[ext_resource type="Script" uid="uid://b6g234w7pfc2q" path="res://Web/web_edge.gd" id="1_17jfg"]
+
+[node name="WebEdge" type="Node2D" unique_id=1847194456]
+script = ExtResource("1_17jfg")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=416533116]
+position = Vector2(48, 2)
+points = PackedVector2Array(-48, -2, -48, -2)

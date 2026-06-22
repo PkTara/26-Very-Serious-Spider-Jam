@@ -1,9 +1,45 @@
 [gd_scene format=3 uid="uid://bw4ffkja4kwf8"]
 
-[ext_resource type="Texture2D" uid="uid://mhpyd62684n4" path="res://spidey-boy.png" id="1_xj2se"]
+[ext_resource type="PackedScene" uid="uid://b1a1dd41x16ny" path="res://player.tscn" id="1_xj2se"]
+[ext_resource type="PackedScene" uid="uid://dha1lev1w3a6p" path="res://Web/WebNode.tscn" id="2_oyolq"]
+[ext_resource type="PackedScene" uid="uid://nnosc2wglpou" path="res://Web/web_manager.tscn" id="2_r2nb4"]
+[ext_resource type="Script" uid="uid://vf7dundr60rv" path="res://debug.gd" id="3_glbrv"]
+[ext_resource type="PackedScene" uid="uid://0w5tkkdccyb8" path="res://Web/WebEdge.tscn" id="3_n6ufi"]
 
 [node name="Nest" type="Node2D" unique_id=1542104825]
 
-[node name="SpideyBoy" type="Sprite2D" parent="." unique_id=1680911043]
-position = Vector2(-11, 127)
-texture = ExtResource("1_xj2se")
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1375808594]
+offset_left = -3684.0
+offset_top = -1707.0
+offset_right = 4603.0
+offset_bottom = 2600.0
+color = Color(0, 0, 0, 1)
+
+[node name="WebManager" parent="." unique_id=1099978510 instance=ExtResource("2_r2nb4")]
+
+[node name="WebEdge" parent="WebManager" unique_id=1847194456 node_paths=PackedStringArray("start_node", "end_node") instance=ExtResource("3_n6ufi")]
+start_node = NodePath("WebNode")
+end_node = NodePath("WebNode2")
+
+[node name="WebNode" parent="WebManager/WebEdge" unique_id=871015597 instance=ExtResource("2_oyolq")]
+
+[node name="WebNode2" parent="WebManager/WebEdge" unique_id=475444767 instance=ExtResource("2_oyolq")]
+position = Vector2(271, 267)
+
+[node name="Debug" type="Node" parent="." unique_id=989001004]
+script = ExtResource("3_glbrv")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1217577625]
+position = Vector2(0, -33)
+points = PackedVector2Array(0, 0, 1119, 5)
+default_color = Color(1, 0.20392157, 1, 1)
+
+[node name="Line2D2" type="Line2D" parent="." unique_id=180791597]
+position = Vector2(6, 570)
+points = PackedVector2Array(0, 0, 1119, 5)
+default_color = Color(1, 0.20392157, 1, 1)
+
+[node name="Player" parent="." unique_id=1692941563 instance=ExtResource("1_xj2se")]
+position = Vector2(541, 297)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=2136248810]

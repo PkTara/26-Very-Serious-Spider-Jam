@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://nnosc2wglpou"]
+
+[ext_resource type="Script" uid="uid://by1pdd0jyi5w1" path="res://Web/web_manager.gd" id="1_doyln"]
+
+[node name="WebManager" type="Node2D" unique_id=1099978510]
+script = ExtResource("1_doyln")
+
+[node name="Nodes" type="Node2D" parent="." unique_id=145121939]
+
+[node name="Edges" type="Node2D" parent="." unique_id=67231596]
